@@ -12,4 +12,10 @@ This script is windows only but can be modified for another OS, do what you wish
 
 
 # How do I use this script?
-Just install the latest version of python [text](https://www.python.org/downloads/)
+Just install the latest version of python [(Click here)](https://www.python.org/downloads/)
+Then simply put it anywhere on your pc (Downloads folder, Desktop etc) and run it
+
+
+# Can I do this without the script?
+Of course, Heres how
+<script src="https://gist.github.com/kronikles000/d4088f63c6039ed3538f91451dbbacd4.js"></script>
