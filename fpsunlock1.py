@@ -23,3 +23,7 @@ while True:
     print("You may have to join and leave roblox to save changes")
     input("Press enter to change fps again or close this to quit")
     space()
+
+# IF YOU CANT GET IT WORKING YOU CAN CHANGE YOUR FPS MANUALLY, CLICK HERE
+#
+#https://gist.github.com/kronikles000/d4088f63c6039ed3538f91451dbbacd4#file-gistfile1-txt

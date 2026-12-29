@@ -19,3 +19,7 @@ Then simply put it anywhere on your pc (Downloads folder, Desktop etc) and run i
 # Can I do this without the script?
 Of course, Heres how:
 [Click here](https://gist.github.com/kronikles000/d4088f63c6039ed3538f91451dbbacd4#file-gistfile1-txt)
+
+
+# Why did you make this if you can do it without a script then?
+I just wanted to make this as a project to keep my python skills up lol, I suppose it makes it easier too.
