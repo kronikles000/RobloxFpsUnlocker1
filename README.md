@@ -17,5 +17,5 @@ Then simply put it anywhere on your pc (Downloads folder, Desktop etc) and run i
 
 
 # Can I do this without the script?
-Of course, Heres how
-<script src="https://gist.github.com/kronikles000/d4088f63c6039ed3538f91451dbbacd4.js"></script>
+Of course, Heres how:
+[Click here](https://gist.github.com/kronikles000/d4088f63c6039ed3538f91451dbbacd4#file-gistfile1-txt)
